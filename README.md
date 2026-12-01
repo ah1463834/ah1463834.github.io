@@ -1,6 +1,8 @@
 # AH — Portfolio
 
-Creative, colorful personal portfolio for **AH** (Developer & Creator), built as a static site for **GitHub Pages**.
+Creative, colorful **3D personal portfolio** for **AH** (Developer & Creator), built as a static site for **GitHub Pages**.
+
+3D is powered by **Three.js** (CDN): a full-page WebGL scene with floating shapes, particles, mouse parallax and scroll-driven camera movement. The hero also has a pure-CSS rotating 3D cube, and project cards tilt in 3D.
 
 ## Live
 https://ah1463834.github.io
@@ -15,8 +17,9 @@ https://ah1463834.github.io
 ## Files
 ```
 index.html    # markup
-styles.css    # theme, layout, animations
+styles.css    # theme, layout, CSS 3D cube, animations
 script.js     # menu, reveal-on-scroll, rotator, tilt, cursor glow
+scene.js      # Three.js full-page 3D background scene
 assets/       # avatar
 ```
 
