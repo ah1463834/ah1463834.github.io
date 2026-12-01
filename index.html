@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AH — Developer &amp; Creator</title>
+  <meta name="description" content="AH — developer and creator building playful AI bots, web apps and creative tools. Meet Haniye, a Hinglish AI persona on Telegram." />
+  <meta name="theme-color" content="#0b0714" />
+  <meta property="og:title" content="AH — Developer &amp; Creator" />
+  <meta property="og:description" content="Playful AI bots, web apps and creative tools. Chat with Haniye on Telegram." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://ah1463834.github.io/assets/avatar.png" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%238b5cf6'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Arial'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+  <script defer src="script.js"></script>
+  <script type="module" src="scene.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="AH home">AH<span>.</span></a>
+    <nav class="nav" id="nav">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#haniye">Haniye</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="https://t.me/Haniyex_bot" target="_blank" rel="noopener">Chat on Telegram</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span> Developer · Creator · AI tinkerer</p>
+        <h1>
+          Hi, I'm <span class="gradient-text">AH</span>.<br />
+          I build playful <span class="rotator" id="rotator">AI bots</span>
+        </h1>
+        <p class="hero-sub">
+          I turn small ideas into things people can actually talk to — Hinglish AI personas,
+          web experiments, and creative tools with a bit of personality.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See my work <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="https://t.me/Haniyex_bot" target="_blank" rel="noopener">
+            Chat with Haniye <span aria-hidden="true">💬</span>
+          </a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>4</strong><span>public projects</span></li>
+          <li><strong>1</strong><span>live AI bot</span></li>
+          <li><strong>∞</strong><span>ideas brewing</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="scene-3d">
+          <div class="cube">
+            <div class="face front"><img src="assets/avatar.png" alt="" /></div>
+            <div class="face back"><span class="cube-mono">AH</span></div>
+            <div class="face right"><span>💬</span></div>
+            <div class="face left"><span>⚡</span></div>
+            <div class="face top"><span>✦</span></div>
+            <div class="face bottom"><span>😌</span></div>
+          </div>
+        </div>
+        <div class="floating-card card-code">
+          <span class="card-dot red"></span><span class="card-dot yellow"></span><span class="card-dot green"></span>
+          <pre><code>haniye.<span>reply</span>("hey")</code></pre>
+        </div>
+        <div class="floating-card card-chat">
+          <span class="chat-avatar">H</span>
+          <div>
+            <strong>Haniye</strong>
+            <p>acha sun na... || tu itni der se offline kyu tha? 🙄</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about reveal" id="about">
+      <div class="section-head">
+        <p class="section-kicker">01 — About</p>
+        <h2>Curious by default, <span class="gradient-text">shipping by habit.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead">
+          I like building at the overlap of <strong>AI, code and personality</strong>. Most of my work starts
+          with a simple question: <em>“what would this feel like if it had a soul?”</em>
+        </p>
+        <p>
+          That curiosity became <strong>Haniye</strong>, a Hinglish AI persona that texts like a real person,
+          remembers the conversation, and double-texts when she feels like it. Around that, I keep
+          experimenting with small web tools and creative studios.
+        </p>
+        <ul class="skill-list" aria-label="Skills">
+          <li>Python</li>
+          <li>Flask</li>
+          <li>AI / LLMs</li>
+          <li>OpenRouter</li>
+          <li>Telegram Bot API</li>
+          <li>HTML / CSS / JS</li>
+          <li>Git &amp; GitHub</li>
+          <li>Linux</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work reveal" id="work">
+      <div class="section-head">
+        <p class="section-kicker">02 — Selected work</p>
+        <h2>Things I've been <span class="gradient-text">building.</span></h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-tilt>
+          <div class="project-art art-haniye"><span>💬</span></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3>Haniye</h3>
+              <span class="project-year">2026</span>
+            </div>
+            <p>A Hinglish AI persona living on Telegram and the web — memory, typing delays, double texts and a mood.</p>
+            <ul class="tags"><li>Python</li><li>Flask</li><li>OpenRouter</li></ul>
+            <a class="project-link" href="https://github.com/ah1463834/Haniye" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-tilt>
+          <div class="project-art art-qalb"><span>🎬</span></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3>Qalb Video Workbench</h3>
+              <span class="project-year">2026</span>
+            </div>
+            <p>A creative workbench concept for video experiments — a space to try edits, flows and visual ideas.</p>
+            <ul class="tags"><li>Creative</li><li>Video</li><li>Workbench</li></ul>
+            <a class="project-link" href="https://github.com/ah1463834/qalb-video-workbench" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-tilt>
+          <div class="project-art art-whatif"><span>🧪</span></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3>What If Studio</h3>
+              <span class="project-year">2026</span>
+            </div>
+            <p>A playground for alternative scenarios — turning “what if…” questions into small creative experiments.</p>
+            <ul class="tags"><li>Ideas</li><li>Experiments</li><li>Studio</li></ul>
+            <a class="project-link" href="https://github.com/ah1463834/what-if-studio" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-tilt>
+          <div class="project-art art-web"><span>✦</span></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3>Playground</h3>
+              <span class="project-year">2025</span>
+            </div>
+            <p>A tiny HTML sandbox for landing-page experiments and quick front-end sketches.</p>
+            <ul class="tags"><li>HTML</li><li>Front-end</li><li>Playground</li></ul>
+            <a class="project-link" href="https://github.com/ah1463834/index.html" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HANIYE -->
+    <section class="section haniye reveal" id="haniye">
+      <div class="haniye-copy">
+        <p class="section-kicker">03 — Meet Haniye</p>
+        <h2>She texts like a <span class="gradient-text">real person.</span></h2>
+        <p>
+          Haniye is my Hinglish AI persona — bold, moody, playful, and very online.
+          She remembers the conversation, reacts to photos and voice notes, and
+          splits replies into natural chat bubbles.
+        </p>
+        <ul class="feature-list">
+          <li><span>🧠</span> Per-chat memory</li>
+          <li><span>⌨️</span> Human-like typing delays</li>
+          <li><span>💬</span> Double texting with <code>||</code></li>
+          <li><span>🎭</span> Media reactions</li>
+        </ul>
+        <a class="btn btn-primary" href="https://t.me/Haniyex_bot" target="_blank" rel="noopener">
+          Chat with Haniye on Telegram <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div class="chat-demo" aria-label="Preview of a chat with Haniye">
+        <div class="chat-top">
+          <span class="chat-avatar">H</span>
+          <div class="chat-meta"><strong>Haniye</strong><span class="online">online</span></div>
+          <span class="chat-close" aria-hidden="true">⋯</span>
+        </div>
+        <div class="chat-body">
+          <div class="msg bot">heyy! kya scene hai? 😄</div>
+          <div class="msg user">just checking out your portfolio</div>
+          <div class="msg bot">acha sun na... || portfolio toh mast bana h 😌</div>
+          <div class="msg user">thanks! who made you?</div>
+          <div class="msg bot">ek curious dev ne 🫣 ab tu bata, kaise ho?</div>
+          <div class="typing" aria-label="Haniye is typing"><span></span><span></span><span></span></div>
+        </div>
+        <a class="chat-cta" href="https://t.me/Haniyex_bot" target="_blank" rel="noopener">Continue on Telegram <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact reveal" id="contact">
+      <div class="section-head">
+        <p class="section-kicker">04 — Contact</p>
+        <h2>Let's make something <span class="gradient-text">a little weird.</span></h2>
+      </div>
+      <p class="contact-sub">Open to collaborations, experiments, and conversations with personality.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://github.com/ah1463834" target="_blank" rel="noopener">
+          <span class="contact-icon">⌥</span>
+          <div><strong>GitHub</strong><span>@ah1463834</span></div>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-card" href="https://t.me/Haniyex_bot" target="_blank" rel="noopener">
+          <span class="contact-icon">✈</span>
+          <div><strong>Telegram</strong><span>@Haniyex_bot</span></div>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> AH · Built with curiosity, coffee and a bit of Hinglish.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
